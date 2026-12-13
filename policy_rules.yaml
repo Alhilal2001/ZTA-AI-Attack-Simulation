@@ -1,0 +1,18 @@
+# Zero Trust policy-as-code (reference values from the paper, Section 3.3)
+tiers: [low, medium, high, critical]
+risk_weights: {p: 0.70, d: 0.10, n: 0.08, a: 0.04, s: 0.08}   # R = 0.70p + 0.10d + 0.08n + 0.04a + 0.08s
+thresholds:            # (step_up, deny) per resource sensitivity tier
+  low:      [0.50, 0.75]
+  medium:   [0.40, 0.65]
+  high:     [0.30, 0.55]
+  critical: [0.20, 0.45]
+session_trust: {decay: 0.7, gain: 0.3, revoke_at: 0.5}      # T_t = 0.7*T_(t-1) + 0.3*p_t
+step_up_pass_probability: {legitimate_user: 0.98, attacker_with_stolen_credentials: 0.10}
+rules:
+  R1: {name: least_privilege, if: resource_not_in_role_entitlements, decision: DENY}
+  R2: {name: device_posture, if: "unmanaged on high/critical -> DENY; non-compliant on high/critical -> STEP-UP"}
+  R3: {name: network_location, if: "external network on critical -> DENY; on high -> STEP-UP"}
+  R4: {name: authentication, if: high_or_critical_without_mfa, decision: STEP-UP}
+  R5: {name: adaptive_risk, if: "R >= deny -> DENY; R >= step_up -> STEP-UP"}
+  R6: {name: continuous_evaluation, if: session_trust_deficit >= 0.5, decision: REVOKE_SESSION}
+combination: most_restrictive_wins   # DENY > STEP-UP > ALLOW

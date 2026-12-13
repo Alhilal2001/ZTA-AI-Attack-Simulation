@@ -1,0 +1,210 @@
+{
+ "features": [
+  "Bwd Pkt Len Std",
+  "Init Fwd Win Byts",
+  "Init Bwd Win Byts",
+  "Bwd Pkt Len Mean",
+  "Pkt Size Avg",
+  "Bwd IAT Std",
+  "Bwd Pkt Len Min",
+  "Fwd Header Len",
+  "TotLen Bwd Pkts",
+  "Fwd Seg Size Min",
+  "Fwd IAT Min",
+  "Flow IAT Min",
+  "Fwd Pkt Len Max",
+  "Fwd IAT Max",
+  "Idle Min",
+  "Fwd IAT Tot",
+  "TotLen Fwd Pkts",
+  "Active Min",
+  "Bwd Pkts/s",
+  "ACK Flag Cnt",
+  "Fwd IAT Std",
+  "Fwd Pkt Len Std",
+  "Pkt Len Min",
+  "Bwd IAT Tot",
+  "Fwd Pkts/s",
+  "Flow Byts/s",
+  "Idle Max",
+  "Bwd Seg Size Avg",
+  "Fwd IAT Mean",
+  "Bwd IAT Mean",
+  "Flow IAT Mean",
+  "Flow IAT Max",
+  "Pkt Len Std",
+  "Bwd IAT Max",
+  "Fwd Pkt Len Mean",
+  "Bwd Pkt Len Max",
+  "Bwd IAT Min",
+  "Flow Duration",
+  "PSH Flag Cnt",
+  "Pkt Len Max",
+  "Flow Pkts/s",
+  "Tot Bwd Pkts",
+  "Flow IAT Std",
+  "Bwd Header Len",
+  "Subflow Fwd Byts",
+  "Idle Mean",
+  "Tot Fwd Pkts",
+  "Pkt Len Mean",
+  "Fwd Act Data Pkts",
+  "Active Std",
+  "Active Max",
+  "Pkt Len Var",
+  "URG Flag Cnt",
+  "Subflow Bwd Byts",
+  "Down/Up Ratio",
+  "Fwd PSH Flags",
+  "Fwd Pkt Len Min",
+  "Idle Std",
+  "Fwd Seg Size Avg",
+  "Subflow Bwd Pkts",
+  "Subflow Fwd Pkts",
+  "Active Mean",
+  "FIN Flag Cnt",
+  "SYN Flag Cnt",
+  "CWE Flag Count",
+  "RST Flag Cnt",
+  "ECE Flag Cnt",
+  "Fwd URG Flags"
+ ],
+ "mean_abs_shap": [
+  1.8848796494642388,
+  1.7031784564981327,
+  1.122066560614578,
+  0.9192049156855348,
+  0.5452057164689734,
+  0.4928901279010638,
+  0.43406359938943795,
+  0.3792728662355078,
+  0.32633452143623526,
+  0.32471340628597123,
+  0.3184656479684515,
+  0.30384528740296557,
+  0.27331261580474425,
+  0.2699830218062977,
+  0.22347865717954224,
+  0.21297819576923466,
+  0.1857125689444424,
+  0.1839978881006231,
+  0.17400981571302201,
+  0.17122609388734264,
+  0.16886984130054628,
+  0.15259720164162352,
+  0.15140133255345503,
+  0.15122137343735656,
+  0.14989911264139175,
+  0.14292666830783,
+  0.14212783441505233,
+  0.14040191089603254,
+  0.13024690079309414,
+  0.1263347408603734,
+  0.1247385803668338,
+  0.11518416087995707,
+  0.11280602545192016,
+  0.10958514520244222,
+  0.10460826592446656,
+  0.0998823012089271,
+  0.0991895400360041,
+  0.09496306398825691,
+  0.08570061539125323,
+  0.08496324986601042,
+  0.08483340272672228,
+  0.0793642050019388,
+  0.07514591672613323,
+  0.0728645072318812,
+  0.07034005362079424,
+  0.06725614900799974,
+  0.06577602238013855,
+  0.06141481563917333,
+  0.05762838911639179,
+  0.05680441931663156,
+  0.05630765795305199,
+  0.044426701941422356,
+  0.04048748210768869,
+  0.03176861352680088,
+  0.031746280771188684,
+  0.025491405192244635,
+  0.02512904529171063,
+  0.02436790511158622,
+  0.020834388561909604,
+  0.013929057528011952,
+  0.0128133179376381,
+  0.009306850499828634,
+  0.005360447969732703,
+  0.0026956154893289673,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "per_family_top5": {
+  "DoS/DDoS": [
+   [
+    "Bwd Pkt Len Std",
+    6.959153062273636
+   ],
+   [
+    "Init Fwd Win Byts",
+    2.883304584113457
+   ],
+   [
+    "Bwd Pkt Len Mean",
+    2.6072338339617214
+   ],
+   [
+    "Init Bwd Win Byts",
+    2.148267163003763
+   ],
+   [
+    "Pkt Size Avg",
+    0.9337959062616599
+   ]
+  ],
+  "BruteForce": [
+   [
+    "Init Bwd Win Byts",
+    3.4624097408642154
+   ],
+   [
+    "Init Fwd Win Byts",
+    3.3581572523043244
+   ],
+   [
+    "Bwd IAT Tot",
+    1.2318383380588718
+   ],
+   [
+    "Fwd Seg Size Min",
+    0.8911268353979049
+   ],
+   [
+    "Bwd Pkt Len Min",
+    0.7576091589573595
+   ]
+  ],
+  "Bot": [
+   [
+    "Init Bwd Win Byts",
+    2.313625664819294
+   ],
+   [
+    "Flow IAT Min",
+    1.8182174889896472
+   ],
+   [
+    "Init Fwd Win Byts",
+    1.7718683737316134
+   ],
+   [
+    "Bwd IAT Std",
+    1.2554345672808929
+   ],
+   [
+    "Pkt Size Avg",
+    1.1688896151015034
+   ]
+  ]
+ }
+}
